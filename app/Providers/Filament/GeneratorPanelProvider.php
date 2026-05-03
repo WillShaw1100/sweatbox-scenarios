@@ -27,7 +27,7 @@ class GeneratorPanelProvider extends PanelProvider
             ->default()
             ->id('generator')
             ->path('generator')
-            ->login()
+            //->login()
             ->colors([
                 'primary' => Color::Amber,
             ])
@@ -38,7 +38,7 @@ class GeneratorPanelProvider extends PanelProvider
             ])
             ->discoverWidgets(in: app_path('Filament/Widgets'), for: 'App\Filament\Widgets')
             ->widgets([
-                AccountWidget::class,
+                    //AccountWidget::class,
                 FilamentInfoWidget::class,
             ])
             ->middleware([
@@ -53,7 +53,7 @@ class GeneratorPanelProvider extends PanelProvider
                 DispatchServingFilamentEvent::class,
             ])
             ->authMiddleware([
-                Authenticate::class,
+                //Authenticate::class,
             ]);
     }
 }
